@@ -1,12 +1,12 @@
 ### OUTLINE
  
-1. Introduction + Showing references
-2. Introduction to the Terminal
-3. Introduction to Python
-4. Introduction to virtual environments
-5. Printing in Python
-6. Looping the prints
-7. Introducing blessings
+1. References
+2. the Terminal
+3. Python
+4. virtual environments
+5. Printing
+6. Looping
+7. blessings
 8. Colors
 9. Dimensions
 10. Movement
@@ -18,7 +18,9 @@
  
 #### Technical
 [Blessings](https://pypi.python.org/pypi/blessings)
+
 [Blessings API reference](https://pythonhosted.org/blessings/)
+
 [Noise](https://pypi.python.org/pypi/noise/1.2.2)
  
 #### Artistic
