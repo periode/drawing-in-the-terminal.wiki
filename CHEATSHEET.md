@@ -58,7 +58,7 @@ Virtual environments allow you to create a clean environment to start developing
 
 #### Using a loop
 - If we only print things once, it might be slightly boring. In order to have something happen over and over and over (whether identically or differently), we need to use a **loop**. In Python, it’s a matter of writing **while** followed by **a_condition_currently_met** and what should happen as long as this condition is true. So if we write something like:
-``
+```
 while True:
     print(“lo”, end=””)
 ```
